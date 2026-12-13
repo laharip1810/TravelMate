@@ -1,0 +1,823 @@
+destination_slug,name,category
+visakhapatnam,RK Beach,BEACHES
+visakhapatnam,Kailasagiri,SIGHTSEEING
+visakhapatnam,INS Kursura Submarine Museum,MUSEUMS
+visakhapatnam,Rushikonda Beach,BEACHES
+visakhapatnam,Simhachalam Temple,TEMPLES
+visakhapatnam,Yarada Beach,BEACHES
+araku-valley,Tribal Museum Araku,MUSEUMS
+araku-valley,Padmapuram Gardens,NATURE
+araku-valley,Galikonda View Point,ADVENTURE
+araku-valley,Chaparai Waterfalls,NATURE
+borra-caves,Borra Caves,HERITAGE
+tirupati,Sri Venkateswara Temple Tirumala,TEMPLES
+tirupati,Sri Padmavathi Ammavari Temple,TEMPLES
+tirupati,Talakona Waterfall,NATURE
+tirupati,Sri Venkateswara Zoological Park,WILDLIFE
+tirupati,Kapila Theertham,TEMPLES
+srisailam,Mallikarjuna Swamy Temple,TEMPLES
+srisailam,Srisailam Dam,NATURE
+srisailam,Pathala Ganga,TEMPLES
+srisailam,Akkamahadevi Caves,TEMPLES
+vijayawada,Kanaka Durga Temple,TEMPLES
+vijayawada,Prakasam Barrage,NATURE
+vijayawada,Undavalli Caves,HERITAGE
+vijayawada,Bhavani Island,NATURE
+amaravati,Amaravati Stupa,TEMPLES
+amaravati,Amaravati Archaeological Museum,MUSEUMS
+amaravati,Amareswara Temple,TEMPLES
+gandikota,Gandikota Fort,HERITAGE
+gandikota,Gandikota Canyon,ADVENTURE
+gandikota,Madhavaraya Temple,TEMPLES
+gandikota,Jamia Masjid Gandikota,TEMPLES
+lepakshi,Veerabhadra Temple Lepakshi,TEMPLES
+lepakshi,Lepakshi Nandi,HERITAGE
+lepakshi,Hanging Pillar,HERITAGE
+horsley-hills,Gangotri Lake Horsley Hills,NATURE
+horsley-hills,Horsley Hills Viewpoint,ADVENTURE
+horsley-hills,Horsley Hills Environmental Park,FAMILY
+hyderabad,Charminar,HERITAGE
+hyderabad,Golconda Fort,HERITAGE
+hyderabad,Chowmahalla Palace,HERITAGE
+hyderabad,Salar Jung Museum,MUSEUMS
+hyderabad,Qutb Shahi Tombs,HERITAGE
+hyderabad,Hussain Sagar,NATURE
+hyderabad,Ramoji Film City,MUSEUMS
+hyderabad,Laad Bazaar,SHOPPING
+warangal,Warangal Fort,HERITAGE
+warangal,Kakatiya Kala Thoranam,HERITAGE
+warangal,Bhadrakali Temple,TEMPLES
+warangal,Thousand Pillar Temple,TEMPLES
+warangal,Kakatiya Musical Garden,FAMILY
+ramappa-temple,Ramappa Temple,TEMPLES
+ramappa-temple,Ramappa Lake,NATURE
+thousand-pillar-temple,Thousand Pillar Temple,TEMPLES
+bhadrakali-temple,Bhadrakali Temple,TEMPLES
+bhadrakali-temple,Bhadrakali Lake,NATURE
+laknavaram-lake,Laknavaram Suspension Bridge,HERITAGE
+laknavaram-lake,Laknavaram Lake islands,NATURE
+pakhal-lake,Pakhal Lake,NATURE
+pakhal-lake,Pakhal Wildlife Sanctuary,WILDLIFE
+bogatha-waterfalls,Bogatha Waterfall,NATURE
+bhadrachalam,Sri Sita Ramachandra Swamy Temple,TEMPLES
+bhadrachalam,Parnasala,TEMPLES
+yadadri-yadagirigutta,Sri Lakshmi Narasimha Swamy Temple Yadadri,TEMPLES
+medak-fort,Medak Fort,HERITAGE
+medak-fort,Medak Cathedral,TEMPLES
+medak-fort,Pocharam Wildlife Sanctuary,WILDLIFE
+ananthagiri-hills,Anantha Padmanabha Swamy Temple,TEMPLES
+ananthagiri-hills,Kotpally Reservoir,NATURE
+bengaluru,Lalbagh Botanical Garden,NATURE
+bengaluru,Cubbon Park,NATURE
+bengaluru,Bangalore Palace,HERITAGE
+bengaluru,Tipu Sultan's Summer Palace,HERITAGE
+bengaluru,Vidhana Soudha,HERITAGE
+bengaluru,ISKCON Temple Bangalore,TEMPLES
+mysuru,Mysore Palace,HERITAGE
+mysuru,Chamundi Hills,ADVENTURE
+mysuru,Brindavan Gardens,NATURE
+mysuru,St. Philomena's Church,TEMPLES
+mysuru,Devaraja Market,SHOPPING
+hampi,Virupaksha Temple,TEMPLES
+hampi,Vittala Temple,TEMPLES
+hampi,Stone Chariot,HERITAGE
+hampi,Lotus Mahal,HERITAGE
+hampi,Hemakuta Hill,ADVENTURE
+hampi,Matanga Hill,ADVENTURE
+coorg,Abbey Falls,NATURE
+coorg,Raja's Seat,SIGHTSEEING
+coorg,Dubare Elephant Camp,WILDLIFE
+coorg,Namdroling Monastery,TEMPLES
+coorg,Talakaveri,NATURE
+coorg,Mandalpatti,SIGHTSEEING
+chikkamagaluru,Mullayanagiri,SIGHTSEEING
+chikkamagaluru,Baba Budangiri,SIGHTSEEING
+chikkamagaluru,Hebbe Falls,NATURE
+chikkamagaluru,Kudremukh National Park,WILDLIFE
+chikkamagaluru,Bhadra Wildlife Sanctuary,WILDLIFE
+gokarna,Om Beach,BEACHES
+gokarna,Kudle Beach,BEACHES
+gokarna,Half Moon Beach,BEACHES
+gokarna,Paradise Beach,BEACHES
+gokarna,Mahabaleshwar Temple Gokarna,TEMPLES
+badami,Badami Cave Temples,TEMPLES
+badami,Agastya Lake,NATURE
+badami,Bhutanatha Temples,TEMPLES
+badami,Aihole,HERITAGE
+badami,Pattadakal,HERITAGE
+udupi,Udupi Sri Krishna Matha,TEMPLES
+udupi,Malpe Beach,BEACHES
+udupi,St. Mary's Islands,NATURE
+udupi,Kaup Beach,BEACHES
+jog-falls,Jog Falls,NATURE
+jog-falls,Linganamakki Dam,NATURE
+belur,Chennakeshava Temple Belur,TEMPLES
+halebidu,Hoysaleswara Temple,TEMPLES
+halebidu,Kedareshwara Temple Halebidu,TEMPLES
+halebidu,Halebidu Jain Basadi,HERITAGE
+kabini,Nagarhole National Park,WILDLIFE
+kabini,Kabini Reservoir,NATURE
+munnar,Eravikulam National Park,WILDLIFE
+munnar,Mattupetty Dam,NATURE
+munnar,Top Station,ADVENTURE
+munnar,Tata Tea Museum,MUSEUMS
+munnar,Anamudi,SIGHTSEEING
+munnar,Echo Point Munnar,ADVENTURE
+alappuzha-alleppey,Alappuzha Beach,BEACHES
+alappuzha-alleppey,Vembanad Lake,NATURE
+alappuzha-alleppey,Punnamada Lake,NATURE
+alappuzha-alleppey,Marari Beach,BEACHES
+alappuzha-alleppey,Pathiramanal,RELAXATION
+wayanad,Edakkal Caves,HERITAGE
+wayanad,Banasura Sagar Dam,NATURE
+wayanad,Chembra Peak,ADVENTURE
+wayanad,Wayanad Wildlife Sanctuary,WILDLIFE
+wayanad,Soochipara Falls,NATURE
+wayanad,Pookode Lake,NATURE
+kochi,Fort Kochi,HERITAGE
+kochi,Chinese fishing nets,NATURE
+kochi,Mattancherry Palace,HERITAGE
+kochi,Paradesi Synagogue,TEMPLES
+kochi,St. Francis Church Kochi,TEMPLES
+kochi,Jew Town,HERITAGE
+thekkady,Periyar Tiger Reserve,WILDLIFE
+thekkady,Periyar Lake,NATURE
+thekkady,Kumily spice plantations,NATURE
+varkala,Varkala Cliff,BEACHES
+varkala,Papanasam Beach,BEACHES
+varkala,Janardanaswamy Temple,TEMPLES
+varkala,Kappil Beach,BEACHES
+kovalam,Lighthouse Beach Kovalam,BEACHES
+kovalam,Hawa Beach,BEACHES
+kovalam,Samudra Beach,BEACHES
+kovalam,Vizhinjam Lighthouse,HERITAGE
+kumarakom,Kumarakom Bird Sanctuary,WILDLIFE
+kumarakom,Vembanad Lake,NATURE
+athirappilly,Athirappilly Falls,NATURE
+athirappilly,Vazhachal Falls,NATURE
+bekal,Bekal Fort,HERITAGE
+bekal,Bekal Beach Park,BEACHES
+bekal,Ranipuram,HERITAGE
+chennai,Marina Beach,BEACHES
+chennai,Kapaleeshwarar Temple,TEMPLES
+chennai,Fort St. George,HERITAGE
+chennai,San Thome Basilica,TEMPLES
+chennai,Government Museum Chennai,MUSEUMS
+chennai,Elliot's Beach,BEACHES
+ooty,Government Botanical Garden Ooty,NATURE
+ooty,Ooty Lake,NATURE
+ooty,Doddabetta,SIGHTSEEING
+ooty,Nilgiri Mountain Railway,FAMILY
+ooty,Government Rose Garden Ooty,NATURE
+ooty,Pykara Falls,NATURE
+kodaikanal,Kodaikanal Lake,NATURE
+kodaikanal,Coaker's Walk,SIGHTSEEING
+kodaikanal,Bryant Park,NATURE
+kodaikanal,Pillar Rocks,HERITAGE
+kodaikanal,Guna Caves,HERITAGE
+kodaikanal,Bear Shola Falls,NATURE
+madurai,Meenakshi Amman Temple,TEMPLES
+madurai,Thirumalai Nayakkar Mahal,HERITAGE
+madurai,Gandhi Memorial Museum Madurai,MUSEUMS
+madurai,Vandiyur Mariamman Teppakulam,TEMPLES
+rameswaram,Ramanathaswamy Temple,TEMPLES
+rameswaram,Pamban Bridge,HERITAGE
+rameswaram,Dhanushkodi,TEMPLES
+rameswaram,Agni Theertham,TEMPLES
+rameswaram,Dr APJ Abdul Kalam National Memorial,TEMPLES
+kanyakumari,Vivekananda Rock Memorial,BEACHES
+kanyakumari,Thiruvalluvar Statue,BEACHES
+kanyakumari,Kanyakumari Beach,BEACHES
+kanyakumari,Kumari Amman Temple,TEMPLES
+kanyakumari,Padmanabhapuram Palace,HERITAGE
+thanjavur,Brihadisvara Temple,TEMPLES
+thanjavur,Thanjavur Maratha Palace,HERITAGE
+thanjavur,Saraswathi Mahal Library,MUSEUMS
+mahabalipuram,Shore Temple,TEMPLES
+mahabalipuram,Pancha Rathas,HERITAGE
+mahabalipuram,Descent of the Ganges,HERITAGE
+mahabalipuram,Krishna's Butterball,HERITAGE
+yercaud,Yercaud Lake,NATURE
+yercaud,Lady's Seat,SIGHTSEEING
+yercaud,Killiyur Falls,NATURE
+yercaud,Pagoda Point,TEMPLES
+kanchipuram,Ekambareswarar Temple,TEMPLES
+kanchipuram,Kailasanathar Temple,TEMPLES
+kanchipuram,Kamakshi Amman Temple,TEMPLES
+kanchipuram,Varadharaja Perumal Temple,TEMPLES
+auroville,Matrimandir,TEMPLES
+auroville,Auroville Visitors Centre,TEMPLES
+mumbai,Gateway of India,HERITAGE
+mumbai,Marine Drive,SIGHTSEEING
+mumbai,Chhatrapati Shivaji Maharaj Terminus,HERITAGE
+mumbai,Elephanta Caves,HERITAGE
+mumbai,Colaba Causeway,SHOPPING
+mumbai,Juhu Beach,BEACHES
+mumbai,Siddhivinayak Temple,TEMPLES
+pune,Shaniwar Wada,SIGHTSEEING
+pune,Aga Khan Palace,HERITAGE
+pune,Sinhagad,HERITAGE
+pune,Dagadusheth Halwai Ganapati Temple,TEMPLES
+lonavala,Tiger's Leap,SIGHTSEEING
+lonavala,Bhushi Dam,NATURE
+lonavala,Karla Caves,HERITAGE
+lonavala,Bhaja Caves,HERITAGE
+lonavala,Lohagad,HERITAGE
+mahabaleshwar,Venna Lake,NATURE
+mahabaleshwar,Arthur's Seat,SIGHTSEEING
+mahabaleshwar,Pratapgad,HERITAGE
+mahabaleshwar,Mapro Garden,NATURE
+mahabaleshwar,Elephant's Head Point,ADVENTURE
+ajanta-caves,Ajanta Caves,HERITAGE
+ellora-caves,Kailasa Temple Ellora,TEMPLES
+ellora-caves,Ellora Jain Caves,HERITAGE
+ellora-caves,Grishneshwar Temple,TEMPLES
+nashik,Sula Vineyards,TEMPLES
+nashik,Trimbakeshwar Shiva Temple,TEMPLES
+nashik,Panchavati,TEMPLES
+nashik,Ramkund,TEMPLES
+shirdi,Shirdi Sai Baba Samadhi Mandir,TEMPLES
+shirdi,Dwarkamai,TEMPLES
+alibag,Kolaba Fort,HERITAGE
+alibag,Alibag Beach,BEACHES
+alibag,Kashid Beach,BEACHES
+alibag,Murud-Janjira,BEACHES
+matheran,Panorama Point Matheran,TEMPLES
+matheran,Charlotte Lake,NATURE
+matheran,Louisa Point,ADVENTURE
+matheran,Matheran Hill Railway,FAMILY
+tadoba,Tadoba Andhari Tiger Reserve,WILDLIFE
+north-goa,Anjuna Beach,BEACHES
+north-goa,Vagator Beach,BEACHES
+north-goa,Chapora Fort,HERITAGE
+north-goa,Arambol Beach,BEACHES
+north-goa,Anjuna Flea Market,SHOPPING
+south-goa,Colva Beach,BEACHES
+south-goa,Benaulim Beach,BEACHES
+south-goa,Agonda Beach,BEACHES
+south-goa,Cabo de Rama Fort,HERITAGE
+baga-beach,Baga Beach,BEACHES
+baga-beach,Baga Creek,BEACHES
+calangute-beach,Calangute Beach,BEACHES
+palolem-beach,Palolem Beach,BEACHES
+palolem-beach,Butterfly Beach,BEACHES
+palolem-beach,Cotigao Wildlife Sanctuary,WILDLIFE
+dudhsagar-falls,Dudhsagar Falls,NATURE
+dudhsagar-falls,Bhagwan Mahavir Wildlife Sanctuary,WILDLIFE
+fort-aguada,Fort Aguada,HERITAGE
+fort-aguada,Aguada Lighthouse,HERITAGE
+fort-aguada,Sinquerim Beach,BEACHES
+old-goa,Basilica of Bom Jesus,TEMPLES
+old-goa,Se Cathedral,TEMPLES
+old-goa,Church of St. Francis of Assisi Old Goa,TEMPLES
+old-goa,Church of St. Cajetan,TEMPLES
+panaji,Fontainhas,HERITAGE
+panaji,Our Lady of the Immaculate Conception Church,TEMPLES
+panaji,Miramar Beach,BEACHES
+panaji,Dona Paula,SIGHTSEEING
+jaipur,Amer Fort,HERITAGE
+jaipur,Hawa Mahal,HERITAGE
+jaipur,City Palace Jaipur,HERITAGE
+jaipur,Jantar Mantar Jaipur,HERITAGE
+jaipur,Nahargarh Fort,HERITAGE
+jaipur,Jal Mahal,HERITAGE
+jaipur,Johari Bazaar,SHOPPING
+udaipur,City Palace Udaipur,HERITAGE
+udaipur,Lake Pichola,NATURE
+udaipur,Jag Mandir,TEMPLES
+udaipur,Fateh Sagar Lake,NATURE
+udaipur,Saheliyon-ki-Bari,HERITAGE
+udaipur,Bagore Ki Haveli,HERITAGE
+jaisalmer,Jaisalmer Fort,HERITAGE
+jaisalmer,Sam Sand Dunes,ADVENTURE
+jaisalmer,Patwon Ki Haveli,HERITAGE
+jaisalmer,Gadisar Lake,NATURE
+jaisalmer,Kuldhara,ADVENTURE
+jodhpur,Mehrangarh,HERITAGE
+jodhpur,Umaid Bhawan Palace,HERITAGE
+jodhpur,Jaswant Thada,HERITAGE
+jodhpur,Ghanta Ghar Jodhpur,HERITAGE
+jodhpur,Mandore Garden,NATURE
+mount-abu,Dilwara Temples,TEMPLES
+mount-abu,Nakki Lake,NATURE
+mount-abu,Guru Shikhar,ADVENTURE
+mount-abu,Sunset Point Mount Abu,ADVENTURE
+pushkar,Pushkar Lake,NATURE
+pushkar,Jagatpita Brahma Mandir,TEMPLES
+pushkar,Savitri Temple Pushkar,TEMPLES
+pushkar,Pushkar ghats,TEMPLES
+ajmer,Ajmer Sharif Dargah,TEMPLES
+ajmer,Adhai Din Ka Jhonpra,TEMPLES
+ajmer,Ana Sagar Lake,NATURE
+ajmer,Taragarh Fort Ajmer,HERITAGE
+chittorgarh,Chittor Fort,HERITAGE
+chittorgarh,Vijay Stambha,HERITAGE
+chittorgarh,Rani Padmini's Palace,HERITAGE
+chittorgarh,Kirti Stambha,HERITAGE
+ranthambore,Ranthambore National Park,WILDLIFE
+ranthambore,Ranthambore Fort,HERITAGE
+ranthambore,Padam Talao,NATURE
+bikaner,Junagarh Fort,HERITAGE
+bikaner,Karni Mata Temple,TEMPLES
+bikaner,Lalgarh Palace,HERITAGE
+bikaner,National Research Centre on Camel,HERITAGE
+shimla,The Ridge Shimla,SIGHTSEEING
+shimla,Mall Road Shimla,SHOPPING
+shimla,Jakhoo Temple,TEMPLES
+shimla,Christ Church Shimla,TEMPLES
+shimla,Kufri,SIGHTSEEING
+shimla,Kalka–Shimla Railway,FAMILY
+manali,Hidimba Devi Temple,TEMPLES
+manali,Solang Valley,ADVENTURE
+manali,Atal Tunnel,NATURE
+manali,Old Manali,ADVENTURE
+manali,Vashisht,ADVENTURE
+manali,Rohtang Pass,ADVENTURE
+dharamshala,McLeod Ganj,SIGHTSEEING
+dharamshala,Tsuglagkhang Complex,SIGHTSEEING
+dharamshala,Bhagsu Waterfall,NATURE
+dharamshala,Triund,ADVENTURE
+dharamshala,HPCA Stadium,SIGHTSEEING
+dalhousie,Khajjiar,SIGHTSEEING
+dalhousie,Panchpula,SIGHTSEEING
+dalhousie,St. John's Church Dalhousie,TEMPLES
+dalhousie,Dainkund Peak,TEMPLES
+spiti-valley,Key Monastery,TEMPLES
+spiti-valley,Chandratal,NATURE
+spiti-valley,Dhankar Monastery,TEMPLES
+spiti-valley,Kibber,ADVENTURE
+spiti-valley,Langza,ADVENTURE
+spiti-valley,Tabo Monastery,TEMPLES
+kasol,Parvati River,NATURE
+kasol,Kheerganga,NATURE
+kasol,Manikaran Sahib,TEMPLES
+kasol,Tosh,NATURE
+kullu,Raghunath Temple Kullu,TEMPLES
+kullu,Bijli Mahadev,ADVENTURE
+kullu,Great Himalayan National Park,WILDLIFE
+bir-billing,Billing take-off site,ADVENTURE
+bir-billing,Bir Tibetan Colony,ADVENTURE
+bir-billing,Chokling Monastery,TEMPLES
+chamba,Lakshmi Narayan Temple Chamba,TEMPLES
+chamba,Bhuri Singh Museum,MUSEUMS
+chamba,Chamera Lake,NATURE
+rishikesh,Laxman Jhula,TEMPLES
+rishikesh,Ram Jhula,TEMPLES
+rishikesh,Triveni Ghat,TEMPLES
+rishikesh,Parmarth Niketan,TEMPLES
+rishikesh,Beatles Ashram,TEMPLES
+rishikesh,Neer Garh Waterfall,NATURE
+haridwar,Har Ki Pauri,TEMPLES
+haridwar,Mansa Devi Temple Haridwar,TEMPLES
+haridwar,Chandi Devi Temple Haridwar,TEMPLES
+mussoorie,Kempty Falls,NATURE
+mussoorie,Gun Hill,ADVENTURE
+mussoorie,Camel's Back Road,SIGHTSEEING
+mussoorie,Lal Tibba,SIGHTSEEING
+mussoorie,Mall Road Mussoorie,SHOPPING
+nainital,Naini Lake,NATURE
+nainital,Naina Devi Temple,TEMPLES
+nainital,Snow View Point,ADVENTURE
+nainital,Tiffin Top,ADVENTURE
+nainital,Mall Road Nainital,SHOPPING
+auli,Auli Ropeway,ADVENTURE
+auli,Gorson Bugyal,NATURE
+auli,Auli artificial lake,NATURE
+jim-corbett-national-park,Dhikala Zone,WILDLIFE
+jim-corbett-national-park,Corbett Falls,NATURE
+jim-corbett-national-park,Garjiya Devi Temple,TEMPLES
+jim-corbett-national-park,Jim Corbett Museum,MUSEUMS
+kedarnath,Kedarnath Temple,TEMPLES
+kedarnath,Bhairavnath Temple Kedarnath,TEMPLES
+kedarnath,Gandhi Sarovar,TEMPLES
+badrinath,Badrinath Temple,TEMPLES
+badrinath,Tapt Kund,TEMPLES
+badrinath,Mana village,TEMPLES
+badrinath,Vasudhara Falls,NATURE
+valley-of-flowers,Valley of Flowers National Park,WILDLIFE
+valley-of-flowers,Hemkund Sahib,TEMPLES
+valley-of-flowers,Ghangaria,NATURE
+chopta,Tungnath,ADVENTURE
+chopta,Chandrashila,ADVENTURE
+chopta,Deoria Tal,NATURE
+kolkata,Victoria Memorial,SIGHTSEEING
+kolkata,Howrah Bridge,HERITAGE
+kolkata,Dakshineswar Kali Temple,TEMPLES
+kolkata,Indian Museum,MUSEUMS
+kolkata,Park Street,NATURE
+kolkata,Kumartuli,SIGHTSEEING
+kolkata,Belur Math,TEMPLES
+darjeeling,Tiger Hill,ADVENTURE
+darjeeling,Darjeeling Himalayan Railway,FAMILY
+darjeeling,Batasia Loop,SIGHTSEEING
+darjeeling,Happy Valley Tea Estate,NATURE
+darjeeling,Padmaja Naidu Himalayan Zoological Park,WILDLIFE
+darjeeling,Japanese Peace Pagoda Darjeeling,TEMPLES
+kalimpong,Zang Dhok Palri Phodang,SIGHTSEEING
+kalimpong,Deolo Hill,ADVENTURE
+kalimpong,Durpin Monastery,TEMPLES
+kalimpong,Mangal Dham,TEMPLES
+sundarbans,Sundarbans National Park,WILDLIFE
+sundarbans,Sajnekhali Watch Tower,WILDLIFE
+sundarbans,Dobanki Canopy Walk,WILDLIFE
+digha,Digha Beach,BEACHES
+digha,Talsari Beach,BEACHES
+digha,Mandarmani,BEACHES
+digha,Digha Science Centre,MUSEUMS
+santiniketan,Visva-Bharati University,HERITAGE
+santiniketan,Rabindra Bhavana,HERITAGE
+santiniketan,Sonajhurir Haat,SHOPPING
+jaldapara-national-park,Jaldapara National Park,WILDLIFE
+jaldapara-national-park,Chilapata Forest,NATURE
+tawang,Tawang Monastery,TEMPLES
+tawang,Sela Pass,ADVENTURE
+tawang,Sangetsar Tso,NATURE
+tawang,Nuranang Falls,NATURE
+tawang,Tawang War Memorial,TEMPLES
+ziro-valley,Talley Valley Wildlife Sanctuary,WILDLIFE
+ziro-valley,Ziro Puto,NATURE
+bomdila,Bomdila Monastery,TEMPLES
+bomdila,Eaglenest Wildlife Sanctuary,WILDLIFE
+dirang,Dirang Dzong,HERITAGE
+dirang,Sangti Valley,ADVENTURE
+namdapha-national-park,Namdapha National Park,WILDLIFE
+itanagar,Ita Fort,HERITAGE
+itanagar,Gyakar Sinyi,SIGHTSEEING
+itanagar,Jawaharlal Nehru State Museum,MUSEUMS
+kaziranga-national-park,Kaziranga National Park,WILDLIFE
+kaziranga-national-park,Kaziranga Orchid and Biodiversity Park,NATURE
+guwahati,Kamakhya Temple,TEMPLES
+guwahati,Umananda Temple,TEMPLES
+guwahati,Assam State Museum,MUSEUMS
+guwahati,Pobitora Wildlife Sanctuary,WILDLIFE
+majuli,Auniati Satra,TEMPLES
+majuli,Kamalabari Satra,TEMPLES
+majuli,Garamur Satra,TEMPLES
+manas-national-park,Manas National Park,WILDLIFE
+sivasagar,Rang Ghar,HERITAGE
+sivasagar,Talatal Ghar,HERITAGE
+sivasagar,Kareng Ghar,HERITAGE
+sivasagar,Sivasagar Tank,NATURE
+jorhat,Hollongapar Gibbon Sanctuary,WILDLIFE
+bodh-gaya,Mahabodhi Temple,TEMPLES
+bodh-gaya,Great Buddha Statue,TEMPLES
+bodh-gaya,Bodhi Tree,TEMPLES
+nalanda,Nalanda Mahavihara,TEMPLES
+nalanda,Nalanda Archaeological Museum,MUSEUMS
+nalanda,Xuanzang Memorial Hall,HERITAGE
+rajgir,Vishwa Shanti Stupa Rajgir,TEMPLES
+rajgir,Griddhakuta Hill,ADVENTURE
+rajgir,Venu Vana,HERITAGE
+rajgir,Brahmakund,TEMPLES
+patna,Bihar Museum,MUSEUMS
+patna,Golghar,HERITAGE
+patna,Takht Sri Patna Sahib,TEMPLES
+patna,Patna Museum,MUSEUMS
+vaishali,Ashokan Pillar Vaishali,HERITAGE
+vaishali,Relic Stupa Vaishali,TEMPLES
+chitrakote-falls,Chitrakote Falls,NATURE
+kanger-valley-national-park,Kotumsar Cave,NATURE
+kanger-valley-national-park,Tirathgarh Falls,NATURE
+kanger-valley-national-park,Kailash Gufa,NATURE
+jagdalpur,Bastar Palace,HERITAGE
+jagdalpur,Dalpat Sagar,NATURE
+raipur,Purkhauti Muktangan,MUSEUMS
+raipur,Mahant Ghasidas Memorial Museum,MUSEUMS
+sirpur,Laxman Temple Sirpur,TEMPLES
+sirpur,Sirpur Buddhist viharas,TEMPLES
+mainpat,Tiger Point Falls Mainpat,NATURE
+mainpat,Mainpat Tibetan settlement,SIGHTSEEING
+rann-of-kutch,White Rann at Dhordo,ADVENTURE
+rann-of-kutch,Kalo Dungar,ADVENTURE
+rann-of-kutch,Bhuj,ADVENTURE
+rann-of-kutch,Mandvi Beach,BEACHES
+gir-national-park,Gir National Park,WILDLIFE
+gir-national-park,Devalia Safari Park,WILDLIFE
+gir-national-park,Kamleshwar Dam,NATURE
+ahmedabad,Sabarmati Ashram,TEMPLES
+ahmedabad,Adalaj Stepwell,HERITAGE
+ahmedabad,Sidi Saiyyed Mosque,TEMPLES
+ahmedabad,Manek Chowk,SHOPPING
+ahmedabad,Kankaria Lake,NATURE
+ahmedabad,Calico Museum of Textiles,MUSEUMS
+statue-of-unity,Statue of Unity,HERITAGE
+statue-of-unity,Sardar Sarovar Dam,TEMPLES
+dwarka,Dwarkadhish Temple,TEMPLES
+dwarka,Bet Dwarka,TEMPLES
+dwarka,Nageshvara Jyotirlinga,TEMPLES
+dwarka,Rukmini Devi Temple,TEMPLES
+somnath,Somnath Temple,TEMPLES
+somnath,Triveni Sangam Somnath,TEMPLES
+somnath,Bhalka Tirth,TEMPLES
+patan-rani-ki-vav,Rani ki Vav,HERITAGE
+patan-rani-ki-vav,Sahastralinga Talav,NATURE
+saputara,Saputara Lake,NATURE
+saputara,Gira Falls,NATURE
+kurukshetra,Brahma Sarovar,TEMPLES
+kurukshetra,Jyotisar,TEMPLES
+kurukshetra,Sri Krishna Museum Kurukshetra,MUSEUMS
+kurukshetra,Kurukshetra Panorama and Science Centre,MUSEUMS
+morni-hills,Tikkar Taal,NATURE
+morni-hills,Morni Fort,HERITAGE
+pinjore-gardens,Yadavindra Gardens,NATURE
+sultanpur-national-park,Sultanpur National Park,WILDLIFE
+surajkund,Surajkund Mela ground,TEMPLES
+surajkund,Surajkund reservoir,TEMPLES
+ranchi,Hundru Falls,NATURE
+ranchi,Dassam Falls,NATURE
+ranchi,Jonha Falls,NATURE
+ranchi,Pahari Mandir,TEMPLES
+ranchi,Rock Garden Ranchi,FAMILY
+netarhat,Magnolia Point,ADVENTURE
+netarhat,Upper Ghaghri Falls,NATURE
+netarhat,Netarhat Dam,NATURE
+betla-national-park,Betla National Park,WILDLIFE
+betla-national-park,Palamu Fort,HERITAGE
+deoghar,Baidyanath Temple,TEMPLES
+deoghar,Naulakha Mandir,TEMPLES
+deoghar,Trikuta Parvat,TEMPLES
+jamshedpur,Jubilee Park Jamshedpur,NATURE
+jamshedpur,Dimna Lake,NATURE
+jamshedpur,Dalma Wildlife Sanctuary,WILDLIFE
+parasnath-hill,Shikharji,TEMPLES
+khajuraho,Kandariya Mahadeva Temple,TEMPLES
+khajuraho,Lakshmana Temple Khajuraho,TEMPLES
+khajuraho,Western Group of Temples,TEMPLES
+khajuraho,Panna National Park,WILDLIFE
+sanchi,Great Stupa Sanchi,TEMPLES
+sanchi,Sanchi Archaeological Museum,MUSEUMS
+sanchi,Udayagiri Caves,HERITAGE
+bhopal,Upper Lake Bhopal,NATURE
+bhopal,Taj-ul-Masajid,SIGHTSEEING
+bhopal,Van Vihar National Park,WILDLIFE
+bhopal,Bharat Bhavan,MUSEUMS
+bhopal,Madhya Pradesh Tribal Museum,MUSEUMS
+bhopal,Bhimbetka rock shelters,HERITAGE
+bandhavgarh-national-park,Bandhavgarh National Park,WILDLIFE
+bandhavgarh-national-park,Bandhavgarh Fort,HERITAGE
+kanha-national-park,Kanha National Park,WILDLIFE
+kanha-national-park,Bamni Dadar,WILDLIFE
+pachmarhi,Bee Falls,NATURE
+pachmarhi,Pandav Caves,HERITAGE
+pachmarhi,Dhupgarh,SIGHTSEEING
+pachmarhi,Jata Shankar Caves,HERITAGE
+orchha,Orchha Fort,HERITAGE
+orchha,Jahangir Mahal,HERITAGE
+orchha,Ram Raja Temple,TEMPLES
+orchha,Chhatris of Orchha,HERITAGE
+orchha,Chaturbhuj Temple,TEMPLES
+ujjain,Mahakaleshwar Jyotirlinga,TEMPLES
+ujjain,Ram Ghat Ujjain,TEMPLES
+ujjain,Kal Bhairav Temple Ujjain,TEMPLES
+ujjain,Vedh Shala Ujjain,TEMPLES
+mandu,Jahaz Mahal,HERITAGE
+mandu,Rani Roopmati Pavilion,HERITAGE
+mandu,Hindola Mahal,HERITAGE
+mandu,Baz Bahadur's Palace,HERITAGE
+gwalior,Gwalior Fort,HERITAGE
+gwalior,Jai Vilas Palace,HERITAGE
+gwalior,Tomb of Tansen,HERITAGE
+gwalior,Sas-Bahu Temple,TEMPLES
+imphal,Kangla Fort,HERITAGE
+imphal,Ima Keithel,SHOPPING
+imphal,Imphal War Cemetery,SIGHTSEEING
+imphal,Manipur State Museum,MUSEUMS
+loktak-lake,Loktak Lake,NATURE
+loktak-lake,Sendra Island,NATURE
+keibul-lamjao-national-park,Keibul Lamjao National Park,WILDLIFE
+ukhrul,Shirui Kashung,NATURE
+ukhrul,Khangkhui Cave,NATURE
+moirang,INA Memorial Moirang,HERITAGE
+moirang,Thangjing Temple,TEMPLES
+shillong,Ward's Lake,NATURE
+shillong,Shillong Peak,ADVENTURE
+shillong,Elephant Falls,NATURE
+shillong,Don Bosco Centre for Indigenous Cultures,MUSEUMS
+shillong,Police Bazaar,SHOPPING
+shillong,Umiam Lake,NATURE
+cherrapunji-sohra,Nohkalikai Falls,NATURE
+cherrapunji-sohra,Mawsmai Cave,NATURE
+cherrapunji-sohra,Seven Sisters Falls,NATURE
+cherrapunji-sohra,Double Decker Living Root Bridge,HERITAGE
+mawlynnong,Riwai Living Root Bridge,HERITAGE
+dawki,Umngot River,NATURE
+dawki,Shnongpdeng,NATURE
+dawki,Dawki Bridge,HERITAGE
+mawphlang,Mawphlang Sacred Forest,NATURE
+laitlum-canyons,Laitlum Canyons,ADVENTURE
+aizawl,Durtlang Hills,ADVENTURE
+aizawl,Solomon's Temple Aizawl,TEMPLES
+aizawl,Bara Bazar Aizawl,SIGHTSEEING
+aizawl,Mizoram State Museum,MUSEUMS
+reiek,Reiek Tlang,ADVENTURE
+phawngpui-blue-mountain,Phawngpui National Park,WILDLIFE
+champhai,Murlen National Park,WILDLIFE
+vantawng-falls,Vantawng Falls,NATURE
+kohima,Kohima War Cemetery,CULTURAL
+kohima,Kisama Heritage Village,CULTURAL
+kohima,Nagaland State Museum,MUSEUMS
+dzukou-valley,Dzukou Valley,ADVENTURE
+khonoma,Khonoma village,CULTURAL
+mon,Longwa,CULTURAL
+mon,Shangnyu,CULTURAL
+dimapur,Kachari Ruins,HERITAGE
+dimapur,Triple Falls Seithekema,NATURE
+puri,Jagannath Temple Puri,TEMPLES
+puri,Puri Beach,BEACHES
+puri,Raghurajpur,TEMPLES
+puri,Satapada,NATURE
+konark,Konark Sun Temple,TEMPLES
+konark,Chandrabhaga Beach,BEACHES
+konark,Konark Archaeological Museum,MUSEUMS
+bhubaneswar,Lingaraja Temple,TEMPLES
+bhubaneswar,Mukteshvara Temple,TEMPLES
+bhubaneswar,Udayagiri and Khandagiri Caves,HERITAGE
+bhubaneswar,Odisha State Museum,MUSEUMS
+bhubaneswar,Nandankanan Zoological Park,WILDLIFE
+chilika-lake,Nalabana Bird Sanctuary,WILDLIFE
+chilika-lake,Kalijai Temple,TEMPLES
+chilika-lake,Satapada,NATURE
+chilika-lake,Rambha Bay,NATURE
+bhitarkanika-national-park,Bhitarkanika National Park,WILDLIFE
+bhitarkanika-national-park,Gahirmatha Marine Sanctuary,WILDLIFE
+simlipal-national-park,Barehipani Falls,NATURE
+simlipal-national-park,Joranda Falls,NATURE
+daringbadi,Daringbadi,SIGHTSEEING
+amritsar,Harmandir Sahib,TEMPLES
+amritsar,Jallianwala Bagh,TEMPLES
+amritsar,Attari–Wagah border ceremony,TEMPLES
+amritsar,Partition Museum Amritsar,MUSEUMS
+amritsar,Gobindgarh Fort,HERITAGE
+anandpur-sahib,Takht Sri Kesgarh Sahib,TEMPLES
+anandpur-sahib,Virasat-e-Khalsa,TEMPLES
+patiala,Qila Mubarak Patiala,HERITAGE
+patiala,Sheesh Mahal Patiala,HERITAGE
+patiala,Gurdwara Dukh Niwaran Sahib,TEMPLES
+kapurthala,Jagatjit Palace,HERITAGE
+kapurthala,Moorish Mosque Kapurthala,TEMPLES
+harike-wetland,Harike Wetland,WILDLIFE
+gangtok,MG Marg,SHOPPING
+gangtok,Rumtek Monastery,TEMPLES
+gangtok,Enchey Monastery,TEMPLES
+gangtok,Namgyal Institute of Tibetology,SIGHTSEEING
+gangtok,Tashi View Point,ADVENTURE
+gangtok,Ganesh Tok,SIGHTSEEING
+tsomgo-lake,Tsomgo Lake,NATURE
+tsomgo-lake,Nathu La,ADVENTURE
+tsomgo-lake,Baba Harbhajan Singh Memorial,NATURE
+pelling,Pemayangtse Monastery,TEMPLES
+pelling,Rabdentse,HERITAGE
+pelling,Khecheopalri Lake,NATURE
+pelling,Kanchenjunga Falls,NATURE
+lachung,Yumthang Valley,ADVENTURE
+lachung,Zero Point Yumesamdong,ADVENTURE
+lachung,Lachung Monastery,TEMPLES
+ravangla,Buddha Park of Ravangla,NATURE
+ravangla,Ralang Monastery,TEMPLES
+namchi,Siddhesvara Dham,TEMPLES
+namchi,Samdruptse,TEMPLES
+agartala,Ujjayanta Palace,HERITAGE
+agartala,Heritage Park Agartala,NATURE
+agartala,Jagannath Bari Temple,TEMPLES
+neermahal,Neermahal,HERITAGE
+neermahal,Rudrasagar Lake,NATURE
+unakoti,Unakoti rock carvings,HERITAGE
+udaipur-tripura,Tripura Sundari Temple,TEMPLES
+udaipur-tripura,Bhuvaneswari Temple Udaipur,TEMPLES
+jampui-hills,Betlingshib,SIGHTSEEING
+agra,Taj Mahal,HERITAGE
+agra,Agra Fort,HERITAGE
+agra,Mehtab Bagh,HERITAGE
+agra,Tomb of I'timād-ud-Daulah,HERITAGE
+agra,Kinari Bazaar,SHOPPING
+varanasi,Dashashwamedh Ghat,TEMPLES
+varanasi,Kashi Vishwanath Temple,TEMPLES
+varanasi,Assi Ghat,TEMPLES
+varanasi,Manikarnika Ghat,TEMPLES
+varanasi,Ramnagar Fort,HERITAGE
+sarnath,Dhamek Stupa,TEMPLES
+sarnath,Sarnath Museum,MUSEUMS
+sarnath,Mulagandha Kuti Vihara,TEMPLES
+lucknow,Bara Imambara,HERITAGE
+lucknow,Rumi Darwaza,HERITAGE
+lucknow,Chota Imambara,HERITAGE
+lucknow,The Residency Lucknow,HERITAGE
+lucknow,Hazratganj,HERITAGE
+ayodhya,Ram Mandir,TEMPLES
+ayodhya,Hanuman Garhi,TEMPLES
+ayodhya,Ram ki Paidi,TEMPLES
+ayodhya,Kanak Bhawan,TEMPLES
+mathuravrindavan,Shri Krishna Janmabhoomi,TEMPLES
+mathuravrindavan,Banke Bihari Temple,TEMPLES
+mathuravrindavan,Prem Mandir,TEMPLES
+mathuravrindavan,Vishram Ghat,TEMPLES
+fatehpur-sikri,Buland Darwaza,HERITAGE
+fatehpur-sikri,Jama Masjid Fatehpur Sikri,TEMPLES
+fatehpur-sikri,Panch Mahal,HERITAGE
+prayagraj,Triveni Sangam,TEMPLES
+prayagraj,Allahabad Fort,HERITAGE
+prayagraj,Anand Bhavan,MUSEUMS
+prayagraj,Khusro Bagh,TEMPLES
+dudhwa-national-park,Dudhwa National Park,WILDLIFE
+havelock-island-swaraj-dweep,Radhanagar Beach,BEACHES
+havelock-island-swaraj-dweep,Elephant Beach,BEACHES
+havelock-island-swaraj-dweep,Kalapathar Beach,BEACHES
+sri-vijaya-puram-port-blair,Cellular Jail,HERITAGE
+sri-vijaya-puram-port-blair,Ross Island,NATURE
+sri-vijaya-puram-port-blair,Corbyn's Cove,BEACHES
+sri-vijaya-puram-port-blair,Samudrika Naval Marine Museum,MUSEUMS
+neil-island-shaheed-dweep,Bharatpur Beach,BEACHES
+neil-island-shaheed-dweep,Laxmanpur Beach,BEACHES
+neil-island-shaheed-dweep,Natural Bridge,HERITAGE
+baratang-island,Baratang limestone caves,HERITAGE
+baratang-island,Baratang mud volcano,NATURE
+baratang-island,Parrot Island,NATURE
+diglipur,Ross and Smith Islands,NATURE
+diglipur,Saddle Peak,ADVENTURE
+chandigarh,Capitol Complex,HERITAGE
+chandigarh,Zakir Hussain Rose Garden,NATURE
+chandigarh,Government Museum and Art Gallery Chandigarh,MUSEUMS
+chandigarh,Sector 17 Plaza,SHOPPING
+rock-garden-of-chandigarh,Rock Garden of Chandigarh,FAMILY
+sukhna-lake,Sukhna Lake,NATURE
+daman,Moti Daman Fort,HERITAGE
+daman,Devka Beach,BEACHES
+daman,Jampore Beach,BEACHES
+daman,Bom Jesus Church Daman,TEMPLES
+diu,Diu Fort,HERITAGE
+diu,Nagoa Beach,BEACHES
+diu,St. Paul's Church Diu,TEMPLES
+diu,Naida Caves,HERITAGE
+silvassa,Vanganga Lake Garden,NATURE
+silvassa,Tribal Cultural Museum Silvassa,MUSEUMS
+silvassa,Dudhni Lake,NATURE
+old-delhi,Red Fort,HERITAGE
+old-delhi,Jama Masjid Delhi,TEMPLES
+old-delhi,Chandni Chowk,SHOPPING
+old-delhi,Gurudwara Sis Ganj Sahib,TEMPLES
+new-delhi,India Gate,HERITAGE
+new-delhi,Rashtrapati Bhavan,HERITAGE
+new-delhi,Lotus Temple,TEMPLES
+new-delhi,Akshardham Delhi,TEMPLES
+new-delhi,National Museum New Delhi,MUSEUMS
+new-delhi,Connaught Place,SHOPPING
+mehrauli-qutub-minar,Qutub Minar,HERITAGE
+mehrauli-qutub-minar,Mehrauli Archaeological Park,NATURE
+mehrauli-qutub-minar,Iron pillar of Delhi,HERITAGE
+nizamuddin-humayun-s-tomb,Humayun's Tomb,HERITAGE
+nizamuddin-humayun-s-tomb,Nizamuddin Dargah,TEMPLES
+nizamuddin-humayun-s-tomb,Sunder Nursery,HERITAGE
+srinagar,Dal Lake,NATURE
+srinagar,Shalimar Bagh,NATURE
+srinagar,Nishat Bagh,NATURE
+srinagar,Shankaracharya Temple,TEMPLES
+srinagar,Hazratbal Shrine,TEMPLES
+srinagar,Pari Mahal,HERITAGE
+gulmarg,Gulmarg Gondola,ADVENTURE
+gulmarg,Apharwat Peak,ADVENTURE
+gulmarg,St. Mary's Church Gulmarg,TEMPLES
+pahalgam,Betaab Valley,ADVENTURE
+pahalgam,Aru Valley,ADVENTURE
+pahalgam,Chandanwari,NATURE
+pahalgam,Baisaran,NATURE
+sonamarg,Thajiwas Glacier,ADVENTURE
+sonamarg,Sindh River,NATURE
+vaishno-devi-katra,Vaishno Devi Temple,TEMPLES
+vaishno-devi-katra,Bhairon Temple Vaishno Devi,TEMPLES
+jammu,Raghunath Temple,TEMPLES
+jammu,Bahu Fort,HERITAGE
+jammu,Mubarak Mandi Palace,HERITAGE
+patnitop,Nathatop,ADVENTURE
+patnitop,Sanasar,SIGHTSEEING
+leh,Leh Palace,HERITAGE
+leh,Shanti Stupa Leh,TEMPLES
+leh,Thiksey Monastery,TEMPLES
+leh,Hemis Monastery,TEMPLES
+leh,Magnetic Hill,ADVENTURE
+leh,Hall of Fame Leh,MUSEUMS
+pangong-lake,Pangong Tso,NATURE
+nubra-valley,Diskit Monastery,TEMPLES
+nubra-valley,Hunder sand dunes,ADVENTURE
+nubra-valley,Khardung La,ADVENTURE
+nubra-valley,Turtuk,ADVENTURE
+kargil,Kargil War Memorial,HERITAGE
+kargil,Mulbekh Monastery,TEMPLES
+zanskar,Phuktal Monastery,TEMPLES
+zanskar,Karsha Monastery,TEMPLES
+zanskar,Zanskar River,NATURE
+tso-moriri,Tso Moriri,NATURE
+tso-moriri,Korzok Monastery,TEMPLES
+agatti,Agatti lagoon,NATURE
+bangaram,Bangaram Atoll,NATURE
+kavaratti,Ujra Mosque,TEMPLES
+minicoy,Minicoy Lighthouse,HERITAGE
+kadmat,Kadmat lagoon,NATURE
+puducherry,Promenade Beach,BEACHES
+puducherry,White Town Puducherry,HERITAGE
+puducherry,Sri Aurobindo Ashram,TEMPLES
+puducherry,Paradise Beach,BEACHES
+puducherry,Basilica of the Sacred Heart of Jesus Puducherry,TEMPLES
+karaikal,Karaikal Beach,BEACHES
+karaikal,Karaikal Ammaiyar Temple,TEMPLES
+karaikal,Thirunallar Saneeswaran Temple,TEMPLES
+mahe,St. Theresa's Shrine Mahe,TEMPLES

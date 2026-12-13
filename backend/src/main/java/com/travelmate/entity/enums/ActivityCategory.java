@@ -1,0 +1,5 @@
+package com.travelmate.entity.enums;
+
+public enum ActivityCategory {
+    SIGHTSEEING, ADVENTURE, NATURE, BEACHES, HERITAGE, TEMPLES, FOOD, SHOPPING, FAMILY, WILDLIFE, MUSEUMS, CULTURAL, RELAXATION
+}

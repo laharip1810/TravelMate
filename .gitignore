@@ -1,0 +1,33 @@
+# Secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Java / Maven
+backend/target/
+*.class
+*.jar
+!**/.mvn/wrapper/maven-wrapper.jar
+hs_err_pid*
+
+# Node / Vite
+node_modules/
+frontend/dist/
+frontend/coverage/
+npm-debug.log*
+
+# Uploads & runtime data
+uploads/
+backend/uploads/
+*.log
+
+# IDEs & OS
+.idea/
+*.iml
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.DS_Store
+Thumbs.db

@@ -1,0 +1,12 @@
+name,transport_type,coverage,website,notes
+IRCTC,TRAIN,All India,https://www.irctc.co.in,"Official Indian Railways ticketing. Check train numbers, classes and Tatkal rules on the site."
+Google Flights,FLIGHT,Domestic and international,https://www.google.com/travel/flights,Compare flight schedules and indicative fares across airlines.
+MakeMyTrip,FLIGHT,"Flights, trains, buses, hotels",https://www.makemytrip.com,"Online travel agency for flights, hotels, buses and holiday packages."
+ixigo,TRAIN,"Trains, flights, buses",https://www.ixigo.com,"Train PNR and running-status tools, plus flight and bus search."
+redBus,BUS,Private and state buses across India,https://www.redbus.in,Inter-city bus tickets from private operators and several state transport corporations.
+AbhiBus,BUS,Inter-city buses,https://www.abhibus.com,"Inter-city bus search and tickets, strong in South India."
+Uber,LOCAL,Major Indian cities,https://www.uber.com/in/en/,App-based cabs and autos for local travel.
+Ola,LOCAL,Major Indian cities,https://www.olacabs.com,"App-based cabs, autos and outstation rides."
+Rapido,LOCAL,Many Indian cities,https://www.rapido.bike,"Bike taxis, autos and cabs for short city trips."
+Zoomcar,RENTAL,Self-drive cars in many cities,https://www.zoomcar.com,Self-drive car rentals; check licence and deposit requirements.
+Delhi Metro,LOCAL,Delhi NCR,https://www.delhimetrorail.com,"Metro network covering Delhi, Noida, Gurugram and Faridabad."

@@ -1,0 +1,20 @@
+#!/bin/sh
+# TravelMate Maven launcher for macOS/Linux/Git Bash.
+# Uses "mvn" from PATH when available; otherwise downloads Apache Maven once into ~/.m2/wrapper/dists.
+MAVEN_VERSION=3.9.9
+if command -v mvn >/dev/null 2>&1; then
+  exec mvn "$@"
+fi
+DIST="$HOME/.m2/wrapper/dists"
+MVN="$DIST/apache-maven-$MAVEN_VERSION/bin/mvn"
+if [ ! -x "$MVN" ]; then
+  mkdir -p "$DIST"
+  URL="https://archive.apache.org/dist/maven/maven-3/$MAVEN_VERSION/binaries/apache-maven-$MAVEN_VERSION-bin.tar.gz"
+  echo "Maven not found on PATH. Downloading Apache Maven $MAVEN_VERSION (one-time)..."
+  if command -v curl >/dev/null 2>&1; then
+    curl -fsSL "$URL" | tar xz -C "$DIST" || exit 1
+  else
+    wget -qO- "$URL" | tar xz -C "$DIST" || exit 1
+  fi
+fi
+exec "$MVN" "$@"

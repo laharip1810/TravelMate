@@ -1,0 +1,37 @@
+code|slug|name|type|capital|region|latitude|longitude|official_tourism_website|description
+AP|andhra-pradesh|Andhra Pradesh|STATE|Amaravati|South|15.9129|79.7400||Coastal state with Eastern Ghats valleys, the Tirumala pilgrimage, Buddhist heritage and the Visakhapatnam coastline.
+AR|arunachal-pradesh|Arunachal Pradesh|STATE|Itanagar|Northeast|28.2180|94.7278||Himalayan frontier state of high passes, monasteries and tribal valleys; Inner Line Permit required for Indian visitors.
+AS|assam|Assam|STATE|Dispur|Northeast|26.2006|92.9376||Brahmaputra valley state known for tea gardens, rhinos at Kaziranga and river-island culture.
+BR|bihar|Bihar|STATE|Patna|East|25.0961|85.3131||Land of ancient Magadha with Bodh Gaya, Nalanda and Rajgir on the Buddhist circuit.
+CG|chhattisgarh|Chhattisgarh|STATE|Raipur|Central|21.2787|81.8661||Forested central state with Bastar's waterfalls, caves and tribal traditions.
+GA|goa|Goa|STATE|Panaji|West|15.2993|74.1240||Compact coastal state of beaches, Portuguese-era churches and spice farms.
+GJ|gujarat|Gujarat|STATE|Gandhinagar|West|22.2587|71.1924|https://www.gujarattourism.com|Western state with the white Rann of Kutch, Asiatic lions at Gir, stepwells and pilgrim towns.
+HR|haryana|Haryana|STATE|Chandigarh|North|29.0588|76.0856||North Indian state around Delhi with Mahabharata sites at Kurukshetra and Shivalik foothills.
+HP|himachal-pradesh|Himachal Pradesh|STATE|Shimla|North|31.1048|77.1734|https://himachaltourism.gov.in|Mountain state of hill stations, adventure valleys and cold deserts like Spiti.
+JH|jharkhand|Jharkhand|STATE|Ranchi|East|23.6102|85.2799||Plateau state of waterfalls, forests and tribal culture on the Chota Nagpur plateau.
+KA|karnataka|Karnataka|STATE|Bengaluru|South|15.3173|75.7139|https://www.karnatakatourism.org|Southern state with Hampi and Hoysala temples, coffee hills, wildlife reserves and a long coastline.
+KL|kerala|Kerala|STATE|Thiruvananthapuram|South|10.8505|76.2711|https://www.keralatourism.org|God's Own Country: backwaters, tea hills, beaches and Ayurveda.
+MP|madhya-pradesh|Madhya Pradesh|STATE|Bhopal|Central|22.9734|78.6569|https://www.mptourism.com|The heart of India, with Khajuraho, Sanchi, tiger reserves and Bundela forts.
+MH|maharashtra|Maharashtra|STATE|Mumbai|West|19.7515|75.7139|https://www.maharashtratourism.gov.in|Western state with Mumbai, Ajanta and Ellora caves, Sahyadri hill stations and Konkan beaches.
+MN|manipur|Manipur|STATE|Imphal|Northeast|24.6637|93.9063||Hill-ringed valley state with Loktak Lake's floating islands and classical dance traditions.
+ML|meghalaya|Meghalaya|STATE|Shillong|Northeast|25.4670|91.3662||Abode of clouds: living root bridges, waterfalls, caves and crystal-clear rivers.
+MZ|mizoram|Mizoram|STATE|Aizawl|Northeast|23.1645|92.9376||Hilly state of bamboo forests, ridge-top towns and Mizo culture.
+NL|nagaland|Nagaland|STATE|Kohima|Northeast|26.1584|94.5624||Home of Naga tribes, the Hornbill Festival and trekking valleys like Dzukou.
+OD|odisha|Odisha|STATE|Bhubaneswar|East|20.9517|85.0985|https://odishatourism.gov.in|Temple-rich state with Puri, Konark, Chilika Lake and mangrove parks.
+PB|punjab|Punjab|STATE|Chandigarh|North|31.1471|75.3412||Land of five rivers with the Golden Temple, Sikh heritage and hearty cuisine.
+RJ|rajasthan|Rajasthan|STATE|Jaipur|North|27.0238|74.2179|https://www.tourism.rajasthan.gov.in|Desert state of forts, palaces, lakes and colourful bazaars.
+SK|sikkim|Sikkim|STATE|Gangtok|Northeast|27.5330|88.5122||Small Himalayan state with Kanchenjunga views, monasteries and high-altitude lakes (permits needed for some areas).
+TN|tamil-nadu|Tamil Nadu|STATE|Chennai|South|11.1271|78.6569|https://www.tamilnadutourism.tn.gov.in|Land of Dravidian temples, Nilgiri hill stations and long beaches.
+TG|telangana|Telangana|STATE|Hyderabad|South|18.1124|79.0193||Deccan state with Hyderabad's heritage, Kakatiya temples, lakes and forest waterfalls.
+TR|tripura|Tripura|STATE|Agartala|Northeast|23.9408|91.9882||Small northeastern state with royal palaces, rock carvings and hill ranges.
+UP|uttar-pradesh|Uttar Pradesh|STATE|Lucknow|North|26.8467|80.9462||India's most populous state with the Taj Mahal, Varanasi, Ayodhya and the Buddhist circuit.
+UK|uttarakhand|Uttarakhand|STATE|Dehradun|North|30.0668|79.0193|https://uttarakhandtourism.gov.in|Devbhumi: Himalayan pilgrimages, treks, yoga in Rishikesh and Jim Corbett.
+WB|west-bengal|West Bengal|STATE|Kolkata|East|22.9868|87.8550|https://www.wbtourism.gov.in|From Kolkata's culture to Darjeeling's tea hills and the Sundarbans mangroves.
+AN|andaman-and-nicobar-islands|Andaman and Nicobar Islands|UNION_TERRITORY|Sri Vijaya Puram (Port Blair)|Islands|11.7401|92.6586||Tropical islands with coral reefs, white-sand beaches and freedom-struggle history.
+CH|chandigarh|Chandigarh|UNION_TERRITORY|Chandigarh|North|30.7333|76.7794||Le Corbusier's planned city, capital of both Punjab and Haryana.
+DH|dadra-and-nagar-haveli-and-daman-and-diu|Dadra and Nagar Haveli and Daman and Diu|UNION_TERRITORY|Daman|West|20.3974|72.8328||Former Portuguese enclaves with forts, churches, beaches and forested Dadra and Nagar Haveli.
+DL|delhi|Delhi|UNION_TERRITORY|New Delhi|North|28.6139|77.2090||The capital territory: Mughal monuments, museums, markets and food.
+JK|jammu-and-kashmir|Jammu and Kashmir|UNION_TERRITORY|Srinagar (summer), Jammu (winter)|North|33.7782|76.5762||Valleys, lakes and meadows of Kashmir and the temple city of Jammu.
+LA|ladakh|Ladakh|UNION_TERRITORY|Leh|North|34.2268|77.5619||High-altitude cold desert with monasteries, lakes and mountain passes.
+LD|lakshadweep|Lakshadweep|UNION_TERRITORY|Kavaratti|Islands|10.5667|72.6417||Coral atolls in the Arabian Sea; entry permit required for visitors.
+PY|puducherry|Puducherry|UNION_TERRITORY|Puducherry|South|11.9416|79.8083||Former French territory with colonial quarters, promenades and enclaves on two coasts.

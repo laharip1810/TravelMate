@@ -1,0 +1,43 @@
+destination_slug,name,property_type,price_tier,area,latitude,longitude
+udaipur,Taj Lake Palace,HERITAGE,LUXURY,Lake Pichola,24.5754,73.6800
+udaipur,The Oberoi Udaivilas,RESORT,LUXURY,Lake Pichola (Haridasji Ki Magri),24.5770,73.6730
+jaipur,Rambagh Palace,HERITAGE,LUXURY,Bhawani Singh Road,26.8980,75.8080
+jaipur,Zostel Jaipur,HOSTEL,BUDGET,Old City area,26.9230,75.8180
+jodhpur,Umaid Bhawan Palace,HERITAGE,LUXURY,Circuit House Road,26.2808,73.0470
+jaisalmer,Suryagarh,RESORT,LUXURY,"Kahala Phata, Sam Road",26.9300,70.8500
+ranthambore,The Oberoi Vanyavilas,RESORT,LUXURY,Ranthambore Road,26.0150,76.4100
+hyderabad,Taj Falaknuma Palace,HERITAGE,LUXURY,"Engine Bowli, Falaknuma",17.3311,78.4673
+mumbai,The Taj Mahal Palace,HOTEL,LUXURY,"Apollo Bunder, Colaba",18.9217,72.8332
+agra,The Oberoi Amarvilas,HOTEL,LUXURY,Taj East Gate Road,27.1676,78.0500
+shimla,The Oberoi Cecil,HERITAGE,LUXURY,Chaura Maidan,31.1030,77.1650
+shimla,Wildflower Hall,RESORT,LUXURY,"Chharabra, Mashobra",31.1180,77.2380
+rishikesh,Ananda in the Himalayas,RESORT,LUXURY,Narendra Nagar,30.1430,78.3350
+rishikesh,Zostel Rishikesh,HOSTEL,BUDGET,Tapovan,30.1290,78.3200
+darjeeling,Windamere Hotel,HERITAGE,PREMIUM,Observatory Hill,27.0450,88.2660
+kumarakom,Kumarakom Lake Resort,RESORT,LUXURY,Vembanad Lake shore,9.6150,76.4280
+thekkady,Spice Village,RESORT,PREMIUM,Kumily,9.6000,77.1630
+kochi,Brunton Boatyard,HERITAGE,PREMIUM,Fort Kochi,9.9670,76.2420
+kovalam,The Leela Kovalam,RESORT,LUXURY,Kovalam beach cliff,8.3890,76.9790
+mysuru,Lalitha Mahal Palace Hotel,HERITAGE,PREMIUM,Siddhartha Nagar,12.2960,76.6890
+hampi,Evolve Back Hampi,RESORT,LUXURY,Kamalapura,15.2900,76.4300
+coorg,Evolve Back Coorg,RESORT,LUXURY,Siddapur,12.2700,75.9700
+bengaluru,The Leela Palace Bengaluru,HOTEL,LUXURY,Old Airport Road,12.9606,77.6484
+bengaluru,Taj West End,HOTEL,LUXURY,Race Course Road,12.9840,77.5850
+chennai,ITC Grand Chola,HOTEL,LUXURY,Guindy,13.0100,80.2210
+ooty,Savoy Ooty,HERITAGE,PREMIUM,Sylks Road,11.4140,76.6990
+mahabalipuram,Radisson Blu Resort Temple Bay,RESORT,PREMIUM,Mamallapuram beach,12.6360,80.1980
+puducherry,Palais de Mahe,HERITAGE,PREMIUM,White Town,11.9330,79.8350
+fort-aguada,Taj Fort Aguada Resort & Spa,RESORT,LUXURY,"Sinquerim, Candolim",15.4960,73.7700
+south-goa,The Leela Goa,RESORT,LUXURY,Cavelossim,15.1640,73.9400
+new-delhi,The Imperial New Delhi,HERITAGE,LUXURY,Janpath,28.6260,77.2180
+kolkata,The Oberoi Grand Kolkata,HERITAGE,LUXURY,Chowringhee,22.5610,88.3510
+srinagar,The Lalit Grand Palace Srinagar,HERITAGE,LUXURY,Gupkar Road,34.0870,74.8450
+gulmarg,The Khyber Himalayan Resort & Spa,RESORT,LUXURY,Gulmarg,34.0450,74.3830
+leh,The Grand Dragon Ladakh,HOTEL,PREMIUM,"Old Road, Sheynam",34.1580,77.5870
+gangtok,Mayfair Spa Resort & Casino Gangtok,RESORT,PREMIUM,Lower Samdur,27.3540,88.6150
+varanasi,Taj Nadesar Palace,HERITAGE,LUXURY,Nadesar,25.3410,82.9920
+varanasi,BrijRama Palace,HERITAGE,LUXURY,Darbhanga Ghat,25.3080,83.0110
+varanasi,Zostel Varanasi,HOSTEL,BUDGET,Near Assi Ghat,25.2900,83.0060
+manali,Zostel Manali,HOSTEL,BUDGET,Old Manali,32.2550,77.1820
+havelock-island-swaraj-dweep,Taj Exotica Resort & Spa Andamans,RESORT,LUXURY,Radhanagar,11.9850,92.9520
+munnar,The Tall Trees Munnar,RESORT,PREMIUM,Bison Valley Road,10.0700,77.0700

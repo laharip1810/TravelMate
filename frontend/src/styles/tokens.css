@@ -1,0 +1,47 @@
+/* TravelMate India Edition - design tokens.
+   Palette: midnight navy, warm ivory, muted teal, deep forest, soft sand, elegant gold. */
+:root {
+  --navy-900: #0a1320;
+  --navy-800: #0e1a2b;
+  --navy-700: #16263c;
+  --navy-600: #22364f;
+  --ivory: #faf6ee;
+  --ivory-2: #f4ede0;
+  --paper: #fffdf8;
+  --sand: #e8d9bf;
+  --sand-2: #d9c4a0;
+  --teal: #4e8b8a;
+  --teal-600: #3d7473;
+  --teal-100: #dcebea;
+  --forest: #1f4d3a;
+  --forest-100: #dbe8e0;
+  --gold: #c29b4a;
+  --gold-600: #a7823a;
+  --gold-100: #f3e7cb;
+  --terracotta: #b65a3c;
+  --terracotta-100: #f4e0d8;
+  --ink: #1b2433;
+  --ink-2: #4a5568;
+  --ink-3: #7b8494;
+  --line: #e6dccb;
+  --line-2: #efe7d8;
+
+  --font-display: 'DM Serif Display', 'Georgia', serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --r-xs: 6px;
+  --r-sm: 10px;
+  --r-md: 16px;
+  --r-lg: 24px;
+  --r-xl: 32px;
+  --r-pill: 999px;
+
+  --shadow-1: 0 1px 2px rgba(14, 26, 43, .06), 0 2px 8px rgba(14, 26, 43, .05);
+  --shadow-2: 0 10px 30px -12px rgba(14, 26, 43, .25);
+  --shadow-3: 0 30px 60px -25px rgba(14, 26, 43, .45);
+  --ease: cubic-bezier(.2, .7, .2, 1);
+
+  --topbar-h: 68px;
+  --tabbar-h: 66px;
+  --max: 1240px;
+}

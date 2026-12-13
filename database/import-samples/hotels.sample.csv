@@ -1,0 +1,2 @@
+destination_slug,name,property_type,price_tier,area,latitude,longitude,amenities,website,description
+hampi,Evolve Back Hampi,RESORT,LUXURY,Kamalapura,15.3200,76.4700,,,"Re-importing an existing row updates it instead of creating a duplicate."

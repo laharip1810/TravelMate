@@ -1,0 +1,89 @@
+server:
+  # Render (and most PaaS hosts) inject PORT. Locally the default 8080 is used.
+  port: ${PORT:8080}
+  error:
+    include-message: always
+  forward-headers-strategy: framework
+
+spring:
+  application:
+    name: travelmate-backend
+  # Local development convenience: read KEY=VALUE pairs from a .env file next to the backend or in the
+  # project root, if present. Real environment variables always take precedence.
+  config:
+    import: "optional:file:./.env[.properties],optional:file:../.env[.properties]"
+  datasource:
+    # Either set DB_URL (full JDBC URL), or DB_HOST/DB_PORT/DB_NAME, or DATABASE_URL
+    # (postgres://user:pass@host:5432/db - converted automatically by DatabaseUrlEnvironmentPostProcessor).
+    url: ${DB_URL:jdbc:postgresql://${DB_HOST:localhost}:${DB_PORT:5432}/${DB_NAME:travelmate}}
+    username: ${DB_USERNAME:travelmate}
+    password: ${DB_PASSWORD:travelmate}
+    hikari:
+      maximum-pool-size: ${DB_POOL_SIZE:5}
+      connection-timeout: 30000
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: none
+    properties:
+      hibernate:
+        jdbc:
+          time_zone: UTC
+        format_sql: false
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+  jackson:
+    default-property-inclusion: non_null
+    serialization:
+      write-dates-as-timestamps: false
+    time-zone: UTC
+  servlet:
+    multipart:
+      max-file-size: 5MB
+      max-request-size: 6MB
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      show-details: never
+
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+
+logging:
+  level:
+    root: INFO
+    com.travelmate: ${LOG_LEVEL:INFO}
+
+app:
+  frontend-url: ${FRONTEND_URL:http://localhost:5173}
+  # Comma separated. On Render set this to your static site URL, e.g. https://travelmate-web.onrender.com
+  cors-allowed-origins: ${CORS_ALLOWED_ORIGINS:http://localhost:5173,http://127.0.0.1:5173}
+  reporting-currency: ${REPORTING_CURRENCY:INR}
+  demo:
+    seed-sample-trips: ${DEMO_SEED_TRIPS:true}
+  jwt:
+    # Must be at least 32 characters. ALWAYS override in production (Render generates one in render.yaml).
+    secret: ${JWT_SECRET:change-me-this-is-a-local-development-secret-key-32+chars}
+    expiration-minutes: ${JWT_EXPIRATION_MINUTES:1440}
+    issuer: travelmate
+  gemini:
+    # Backend only. Never put this key in the frontend.
+    api-key: ${GEMINI_API_KEY:}
+    model: ${GEMINI_MODEL:gemini-3.8-flash}
+    base-url: ${GEMINI_BASE_URL:https://generativelanguage.googleapis.com/v1beta}
+    timeout-seconds: ${GEMINI_TIMEOUT_SECONDS:30}
+    rate-limit-per-minute: ${AI_RATE_LIMIT_PER_MINUTE:10}
+  maps:
+    tile-url: ${MAP_TILE_URL:https://tile.openstreetmap.org/{z}/{x}/{y}.png}
+    tile-attribution: ${MAP_TILE_ATTRIBUTION:&copy; OpenStreetMap contributors}
+  scheduling:
+    enabled: ${SCHEDULING_ENABLED:true}
